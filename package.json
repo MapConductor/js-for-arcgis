@@ -1,6 +1,6 @@
 {
   "name": "@mapconductor/js-for-arcgis",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Framework-independent arcgis provider core for MapConductor (shared by react-for-arcgis and vue-for-arcgis)",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -38,7 +38,7 @@
   },
   "dependencies": {
     "@arcgis/core": "^5.2.13",
-    "@mapconductor/js-sdk-core": "^0.5.0"
+    "@mapconductor/js-sdk-core": "^0.5.2"
   },
   "devDependencies": {
     "tsup": "^9.0.0",
